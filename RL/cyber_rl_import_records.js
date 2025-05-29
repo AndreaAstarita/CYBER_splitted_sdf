@@ -72,10 +72,11 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime', './..
             */
             var recordId = module_rl.getDataRecord(requestBody, recType, recordTypeLineID, keyfield);
             if (recordId.success) {
-                log.debug('biz_rl_import_customer<br>REC: ', recordId);
+                log.debug('cyber_rl_import_record<br>REC: ', recordId);
 
+            }else{
+                log.debug('recordId: ', 'Fail');
             }
-            log.debug('recordId: ', 'Fail');
             return recordId;
 
         }

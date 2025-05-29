@@ -178,14 +178,16 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
             // Condizioni di Esistenza:
             if (F !== '' && F !== null) {
                 log.debug('il campo NON è NULLO: ' + F);
-                if (typesObj.select.indexOf(K) === -1 && typesObj.date.indexOf(K) === -1) {
+                if (typesObj.select.indexOf(K) === -1 && typesObj.date.indexOf(K) === -1 && 
+                    K !== "custpage_2663_entity_file_format") { // Eccezione per il record type Bank Details
                     log.debug('il campo è di tipo string');
                     rec.setValue({ fieldId: K, value: F, ignoreFieldChange: true });
                     log.debug({
                         title: K,
                         details: rec.getValue({ fieldId: K })
                     });
-                } else if (typesObj.select.indexOf(K) !== -1) {
+                } else if (typesObj.select.indexOf(K) !== -1 // Introduco una condizione SOLO PER I RECORD BANK DETAILS
+                || (K === "custpage_2663_entity_file_format")) {
                     log.debug('il campo ' + K + ' è di tipo select con indice: ' + typesObj.select.indexOf(K));
                     // Verifico se viene passato l'Internal ID oppure l'externalId
                     if (Object.keys(F)[0] === 'internalId') {
@@ -486,6 +488,10 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
 
         // Funzione di salvataggio record:
         function getDataRecord(inputDatas, recordType, JSONrecordTypeLineID, keyField) {
+            // Eseguo il parse del recordTypeLineID se è stato passato come JSON:
+            if(JSONrecordTypeLineID){
+                var recordTypeLineID = JSON.parse(JSONrecordTypeLineID);
+            }
             try {
                 var Int_ID = searchIntID(recordType, inputDatas[keyField], keyField);
 
