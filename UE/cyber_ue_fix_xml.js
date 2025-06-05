@@ -167,7 +167,7 @@ define(['N/log', 'N/xml', 'N/record', 'N/file', 'N/search'],
                         title: 'XML Content Processed',
                         details: xmlString
                     });
-                    var arrCaratteriDaRimuovere = ['@', '#', '%', '&', '*', '{', '}', '[', ']', '<', '>', '\\', '^', '~', '|', '"', "'", '€', '§', '£', '¤', '©', '®'];
+                    var arrCaratteriDaRimuovere = ['@', '#', '%', '&', '*', '{', '}', '[', ']', '<', '>', '\\', '^', '~', '|', '"', "'", '€', '§', '£', '¤', '©', '®','+amp;'];
 
                     // Dopo aver fatto il parsing:
                     cleanXmlTextNodes(xmlDoc.documentElement, arrCaratteriDaRimuovere);
