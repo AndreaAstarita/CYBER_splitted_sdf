@@ -1,0 +1,43 @@
+{'SUBSIDIARIES': [
+        {'External ID': '', 'Internal ID': '1', 'Name': 'Parent Company', 'City': 'Roma', 'State/Province': '', 'Country': 'Italy', 'Currency': 'EUR', 'UEN': '', 'BRN': '', '[NExIL
+            ] Fiscal Code': '', '[NExIL
+            ] Head Company': '', '[NExIL
+            ] Legal Representative': '', '[NExIL
+            ] Head Company Tax Reg Num': '', '[NExIL
+            ] is Head Company': False, '[NExIL
+            ] Withholding Type': ''
+        },
+        {'External ID': '', 'Internal ID': '5', 'Name': 'Parent Company : Cyber Guru España, S.L.', 'City': 'Madrid', 'State/Province': '', 'Country': 'Spain', 'Currency': 'EUR', 'UEN': '', 'BRN': '', '[NExIL
+            ] Fiscal Code': 'B75928044', '[NExIL
+            ] Head Company': '', '[NExIL
+            ] Legal Representative': '', '[NExIL
+            ] Head Company Tax Reg Num': '', '[NExIL
+            ] is Head Company': False, '[NExIL
+            ] Withholding Type': ''
+        },
+        {'External ID': '', 'Internal ID': '2', 'Name': 'Parent Company : Cyber Guru S.p.A.', 'City': 'Roma', 'State/Province': 'Roma', 'Country': 'Italy', 'Currency': 'EUR', 'UEN': '', 'BRN': '', '[NExIL
+            ] Fiscal Code': '14324511006', '[NExIL
+            ] Head Company': '', '[NExIL
+            ] Legal Representative': '', '[NExIL
+            ] Head Company Tax Reg Num': '', '[NExIL
+            ] is Head Company': False, '[NExIL
+            ] Withholding Type': ''
+        },
+        {'External ID': '', 'Internal ID': '4', 'Name': 'Parent Company : Mantra', 'City': '', 'State/Province': '', 'Country': 'France', 'Currency': 'EUR', 'UEN': '', 'BRN': '', '[NExIL
+            ] Fiscal Code': '', '[NExIL
+            ] Head Company': '', '[NExIL
+            ] Legal Representative': '', '[NExIL
+            ] Head Company Tax Reg Num': '', '[NExIL
+            ] is Head Company': False, '[NExIL
+            ] Withholding Type': ''
+        },
+        {'External ID': '', 'Internal ID': '6', 'Name': 'Parent Company : X Elimination Cyber Guru', 'City': '', 'State/Province': '', 'Country': 'Italy', 'Currency': 'EUR', 'UEN': '', 'BRN': '', '[NExIL
+            ] Fiscal Code': '', '[NExIL
+            ] Head Company': '', '[NExIL
+            ] Legal Representative': '', '[NExIL
+            ] Head Company Tax Reg Num': '', '[NExIL
+            ] is Head Company': False, '[NExIL
+            ] Withholding Type': ''
+        }
+    ]
+}
