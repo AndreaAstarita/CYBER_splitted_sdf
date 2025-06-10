@@ -490,7 +490,7 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
         function getDataRecord(inputDatas, recordType, JSONrecordTypeLineID, keyField) {
             // Eseguo il parse del recordTypeLineID se è stato passato come JSON:
             if(JSONrecordTypeLineID){
-                var recordTypeLineID = JSON.parse(JSONrecordTypeLineID);
+                var JSONrecordTypeLineID = JSON.parse(JSONrecordTypeLineID);
             }
             try {
                 var Int_ID = searchIntID(recordType, inputDatas[keyField], keyField);
@@ -911,7 +911,8 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
                             else {
                                 var lines = inputDatas[key];
                                 log.debug({
-                                    title: 'Cominciano gli items'
+                                    title: '[Update] Cominciano gli items',
+                                    details: "key: " + key
                                 });
                                 // SCOMPOSIZIONE JSON recordTypeLineID IN BASE ALLA SUBLIST:
                                 /*
