@@ -12,6 +12,7 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
             "submachine": "mseSubsidiary"
         }
 
+        
 
         // ------------------------------- Funzioni di autogenerazione delle cartelle:
         function findFolder(folderName, folderParentName) {
