@@ -1,0 +1,33 @@
+{
+    "subtype": "Sale",
+    "externalid": "test_campi_140005",
+    "itemid": "Articolo_test_pm1",
+    "subsidiary": {
+        "internalId": [
+            1
+        ]
+    },
+    "includechildren": true,
+    "taxschedule": {
+        "internalId": "1"
+    },
+    "deferredrevenueaccount": {
+        "internalId": "1325"
+    },
+    "revenuerecognitionrule": {
+        "internalId": "3"
+    },
+    "vsoesopgroup": {
+        "internalId": "NORMAL"
+    },
+    "createrevenueplanson": {
+        "internalId": "-1"
+    },
+    "directrevenueposting": false, // Se questo campo è a true e il campo revreclassfxaccount non è passato, viene settato in autonmatico a 2637
+    "revreclassfxaccount": {
+        "internalId": "2637"
+    },
+    "incomeaccount": {
+        "internalId": "2637"
+    }
+}

@@ -56,18 +56,18 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
                 case "customsearch_lista_subsidiaries":
                     ssTitle = "SUBSIDIARIES"
                     break;
-                // case "customsearch_gold_scad_cust":
-                //     ssTitle = "SCADENZIARI CUST"
-                //     break;
-                // case "customsearchgold_tesoreria_pianodeiconti":
-                //     ssTitle = "PIANO DEI CONTI"
-                //     break;
-                // case "customsearchgold_tesoreria_vendor":
-                //     ssTitle = "ANAGRAFICHE FORNITORI"
-                //     break;
-                // case "customsearchgold_tesoreria_customer":
-                //     ssTitle = "ANAGRAFICHE CLIENTI"
-                //     break;
+                case "customsearchxxns_cg_stateprovince_search":
+                    ssTitle = "STATES AND PROVINCES"
+                    break;
+                case "customsearchxxns_cg_terms":
+                    ssTitle = "TERMS"
+                    break;
+                case "customsearchxxns_cg_account_receivable":
+                    ssTitle = "RECEIVABLE ACCOUNTS"
+                    break;
+                case "customsearchxxns_cg_numbering_flow":
+                    ssTitle = "NUMBERING FLOW"
+                    break;
                 default:
                     log.error("ssTitle non presente")
             }

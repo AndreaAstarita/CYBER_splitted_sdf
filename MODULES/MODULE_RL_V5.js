@@ -272,15 +272,29 @@ define(['N/log', 'N/record', 'N/query', 'N/search', 'N/file', 'N/runtime'],
                     if (Object.keys(F)[0] === 'internalId') {
                         log.debug({
                             title: 'Istruzione Inserimento array di valori:',
-                            details: 'rec.setValue({ fieldId:' + K + ', value: ' + F.internalId + ', ignoreFieldChange: true });'
+                            details: 'rec.setValue({ fieldId:' + K + ', value: [' + F.internalId + '], ignoreFieldChange: true });'
                         });
-                        // Map array elements to get array of internal IDs
+                        log.debug({
+                            title: 'Multiselect Type',
+                            details: typeof(F.internalId)
+                        });
+                        log.debug({
+                            title: 'Multiselect Value',
+                            details: F.internalId
+                        });
+                        
+                        const internalIds = Array.isArray(F.internalId) ? F.internalId : [F.internalId]; // Convert to array if not already
+                        log.debug({
+                            title: 'Array.isArray(F.internalId)',
+                            details: Array.isArray(F.internalId)
+                        });
                         // const internalIds = F.internalId.map(f => f);
                         rec.setValue({ fieldId: K, value: F.internalId, ignoreFieldChange: true });
                         log.debug({
                             title: 'valori array -' + K + '- inseriti:',
-                            details: internalId
+                            details: rec.getValue({fieldId:K})
                         });
+                        
                     } else {
                         log.debug('internal ids ASSENTI');
                         // DA SVILUPPARE!!!!!
