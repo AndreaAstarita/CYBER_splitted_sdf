@@ -68,6 +68,18 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
                 case "customsearchxxns_cg_numbering_flow":
                     ssTitle = "NUMBERING FLOW"
                     break;
+                case "customsearch_xxns_lista_sales_rep_cyber_":
+                    ssTitle = "SALES REP"
+                    break;
+                case "customsearchxxns_industry_category_l1":
+                    ssTitle = "INDUSTRY CATEGORY L1"
+                    break;
+                case "customsearchxxns_industry_category_l2":
+                    ssTitle = "INDUSTRY CATEGORY L2"
+                    break;
+                case "customsearchxxns_size":
+                    ssTitle = "SIZE"
+                    break;
                 default:
                     log.error("ssTitle non presente")
             }
