@@ -80,6 +80,27 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
                 case "customsearchxxns_size":
                     ssTitle = "SIZE"
                     break;
+                case "customsearch_xxns_band_search":
+                    ssTitle = "BAND"
+                    break;
+                case "customsearch_xxns_service_item_cg":
+                    ssTitle = "SERVICE ITEM"
+                    break;
+                case "customsearch_xxns_customer_search_cg":
+                    ssTitle = "CUSTOMER"
+                    break;
+                case "customsearch_xxns_end_user_search_cg":
+                    ssTitle = "END USER"
+                    break;
+                case "customsearch_xxns_partner_search_cg":
+                    ssTitle = "PARTNER"
+                    break;
+                case "customsearch_xxns_billing_schedule_cg":
+                    ssTitle = "BILLING_SCHEDULE"
+                    break;
+                case "customsearch_xxns_sales_order_search_cg":
+                    ssTitle = "SALES ORDER"
+                    break;
                 default:
                     log.error("ssTitle non presente")
             }
@@ -154,8 +175,8 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
                 objSS[ssTitle] = resComp;
                 return objSS;
 
-            } catch (e) { 
-                log.debug(e.title, e.message) 
+            } catch (e) {
+                log.debug(e.title, e.message)
                 return { error: e.message, title: e.title }
             }
         }
