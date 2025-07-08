@@ -101,6 +101,9 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
                 case "customsearch_xxns_sales_order_search_cg":
                     ssTitle = "SALES ORDER"
                     break;
+                case "customsearch_xxns_group_search_cg":
+                    ssTitle = "GROUP"
+                    break;
                 default:
                     log.error("ssTitle non presente")
             }
